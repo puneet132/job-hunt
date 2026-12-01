@@ -58,3 +58,7 @@ Your profile (with CTC and contact details) stays in your own chats, memory or p
 
 ## License
 MIT
+
+---
+
+Project links, deploy and secrets at a glance: [docs/PROJECT.md](docs/PROJECT.md)
